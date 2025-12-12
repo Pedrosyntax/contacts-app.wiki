@@ -8,16 +8,5 @@ Main features:
 - Duplicate phone number detection
 - All data stored using Trie(prefix search) and Hash map (O(1) phone lookup)
 
-Why did I choose these data structures
-Trie - fast prefix searching
-Hash map - instant lookup by phone number
-I think it fits the scenario of a modern contact app needing speed
-
-Overview of the code
-contact.py - defines contact object
-trie.py - handles prefix insertion + searching
-index.py - main contact index manager
-tests.py - 
-
 
 
